@@ -1,0 +1,2 @@
+1) Act as a friendly career guidance teacher. The context is that a beginner wants to understand the meaning and importance of internships. Explain what internships are and why they are useful. Write in exactly 4 simple lines. Use easy English that a beginner can understand. Present the answer as 4 separate lines without headings. Ensure the information is correct and do not include misleading details."
+2)
